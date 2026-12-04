@@ -2,7 +2,7 @@
 'use strict'
 
 const { describe, test } = require('node:test')
-const assert = require('node:assert')
+const assert = require('node:assert/strict')
 
 const { config, make, foo_plugin, close } = require('./support')
 
