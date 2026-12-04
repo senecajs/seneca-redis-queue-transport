@@ -32,3 +32,4 @@ was never published; its changes are part of this release.
 * Obsolete tooling (Travis, coveralls, docco, pre-commit, eslint, Node 4
   Dockerfile) removed. Documentation reorganized into tutorials, how-to
   guides, reference and explanation under `docs/`.
+* The repository has an `.nvmrc` that selects Node.js 24.
