@@ -33,3 +33,5 @@ was never published; its changes are part of this release.
   Dockerfile) removed. Documentation reorganized into tutorials, how-to
   guides, reference and explanation under `docs/`.
 * The repository has an `.nvmrc` that selects Node.js 24.
+* The tests use `node:assert/strict` instead of `node:assert`. Every
+  check passes unchanged.
