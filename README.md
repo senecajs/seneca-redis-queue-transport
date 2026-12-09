@@ -68,7 +68,7 @@ listeners as you run. See
 
 * Report problems on the [GitHub issue tracker][github issue].
 * Seneca documentation: [senecajs.org][] and the
-  [Seneca repository docs](https://github.com/senecajs/seneca/tree/master/docs).
+  [Seneca repository docs](https://github.com/senecajs/seneca/tree/main/docs).
 * Commercial support: [Voxgig](https://www.voxgig.com).
 
 ## API
