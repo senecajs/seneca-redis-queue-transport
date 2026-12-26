@@ -23,6 +23,9 @@ was never published; its changes are part of this release.
   now the Seneca `timeout` option minus 555, as intended; the old code
   set an unused top-level value on shared module state instead. The
   plugin does not read this setting.
+* `redis` moves from `^2.8.0` to `^3.1.2`, which fixes a denial of service
+  in its monitor mode (GHSA-35q2-47q7-3pc3). The plugin does not use that
+  mode.
 * Tests use `node:test` in place of lab 11, against Redis
   (`npm run services:up` starts `redis:8.10` on host port 16383); tested
   on Node.js 26 with Redis 7. CI is provided as a patch in `.patches/`.

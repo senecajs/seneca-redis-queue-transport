@@ -45,7 +45,7 @@
   },
   "dependencies": {
     "lodash": "^4.17.21",
-    "redis": "^2.8.0"
+    "redis": "^3.1.2"
   },
   "devDependencies": {
     "@seneca/transport": "^9.0.0",
